@@ -4,3 +4,5 @@ node_modules
 coverage
 dist
 .github
+# Real Kubernetes secret values (template: k8s/secret.yaml.example)
+k8s/secret.yaml
